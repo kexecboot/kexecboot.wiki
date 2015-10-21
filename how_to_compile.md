@@ -11,6 +11,6 @@ Way below should be used only if your distribution have no ready way to install 
 
  If you wish to improve this page or/and add here some distro-dependend ways please [contact us][2].
 
-[1]: https://github.com/kexecboot/kexecboot/wiki/Contactconfigure_options
+[1]: https://github.com/kexecboot/kexecboot/wiki/configure_options
 [2]: https://github.com/kexecboot/kexecboot/wiki/Contact
   
