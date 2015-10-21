@@ -3,12 +3,28 @@
 * [About][about]
 * [Screenshots][screenshots]
 * [Documentation][documentation]
+    * [How kexecboot works][how_kexecboot_works]
+    * [How to brand kexecboot for my distro][how_to_brand]
+    * [How to use kexecboot][how_to_use]
+    * [How to write config file][how_to_write_config]
+    * [Kexecboot configure options][configure_options]
+    * [How to compile kexecboot][how_to_compile]
 * [Download][download]
 * [Contact][contact]
 
-[home]: https://github.com/kexecboot/kexecboot/wiki/Home
-[about]: https://github.com/kexecboot/kexecboot/wiki/About
-[screenshots]: https://github.com/kexecboot/kexecboot/wiki/Screenshots
-[documentation]: https://github.com/kexecboot/kexecboot/wiki/Documentation
+[home]: https://github.com/kexecboot/kexecboot/wiki/home
+
+[about]: https://github.com/kexecboot/kexecboot/wiki/about
+
+[screenshots]: https://github.com/kexecboot/kexecboot/wiki/screenshots
+
+[documentation]: https://github.com/kexecboot/kexecboot/wiki/documentation
+[how_kexecboot_works]: https://github.com/kexecboot/kexecboot/wiki/how_kexecboot_works
+[how_to_brand]: https://github.com/kexecboot/kexecboot/wiki/how_to_brand
+[how_to_use]: https://github.com/kexecboot/kexecboot/wiki/how_to_use
+[how_to_write_config]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
+[configure_options]: https://github.com/kexecboot/kexecboot/wiki/configure_options
+[how_to_compile]: https://github.com/kexecboot/kexecboot/wiki/how_to_compile
+
 [download]: https://github.com/kexecboot/kexecboot/wiki/Download
 [contact]: https://github.com/kexecboot/kexecboot/wiki/Contact
