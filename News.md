@@ -7,7 +7,7 @@ We have moved the contents of the website here in the GitHub Wiki.
 ### kexecboot v 0.6 released
 Submitted by ant on Tue, 10/15/2013 - 12:51
 
-Incorporating patches from development branches, commit [rev 4a5d01e][4] finally updates to version 0.6.
+Incorporating patches from development branches, commit [rev 4a5d01e][1] finally updates to version 0.6.
 
 Download the tarball or clone the git repository.
 
@@ -16,12 +16,12 @@ Submitted by ant on Wed, 09/19/2012 - 11:14
 
 Documentation has been updated with a short example illustrating how a kexecboot-enabled kernel can be built using the OpenEmbedded/Yocto framework.
 
-See [ here][5].
+See [ here][2].
 
 ### boot.cfg changes
 Submitted by ant on Mon, 06/18/2012 - 12:21
 
-Since [rev 4f9e066][6] the section delimiter is LABEL (previously it was KERNEL).
+Since [rev 4f9e066][3] the section delimiter is LABEL (previously it was KERNEL).
 
 The documentation has been updated, please check your boot.cfg and edit it accordingly.
 
@@ -30,7 +30,7 @@ Submitted by ant on Mon, 06/18/2012 - 12:16
 
 If both USE_FBMENU and USE_TEXTUI have been configured then kexecboot will fallback to text if GUI cannot be initialized.
 
-This has been applied in [rev f3d1606][7]
+This has been applied in [rev f3d1606][4]
 
 ### UBIFS support almost completed
 Submitted by ant on Mon, 06/11/2012 - 16:34
@@ -62,13 +62,13 @@ To change FB UI size limits you was needed to alter defines `LYT_MAX_WIDTH`/`LYT
 
 ### Site migrated to drupal
 Submitted by Jay7 on Wed, 04/20/2011 - 12:55
-We have changed our sites CMS engine today. So our site is [powered by Drupal][8] now.
+We have changed our sites CMS engine today. So our site is [powered by Drupal][5] now.
 
 ### Text-mode UI and multiple kernels per partition
 Submitted by Jay7 on Wed, 03/02/2011 - 03:26
 Kexecboot got simple text-mode user interface. So now you can use kexecboot without framebuffer.
 Other frequently asked feature that was implemented is ability to have multiple kernels per partition on device.
-Now boot.cfg may have multiple sections that are delimited by KERNEL parameter. Read [how to write config file][9] for details. 
+Now boot.cfg may have multiple sections that are delimited by KERNEL parameter. Read [how to write config file][6] for details. 
 
 ### Happy new year!
 Submitted by Jay7 on Fri, 12/31/2010 - 03:56
@@ -90,10 +90,10 @@ Submitted by Jay7 on Wed, 12/08/2010 - 00:37
 Kexecboot project got nice website today.
 
 
-[4]: https://github.com/kexecboot/kexecboot/commit/4a5d01e1c482722c4273edf8d01c13ecdb26884d
-[5]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
-[6]: https://github.com/kexecboot/kexecboot/commit/4f9e066b69a85e671d3f5455706766f90e02d4a0
-[7]: https://github.com/kexecboot/kexecboot/commit/f3d1606546f8816ed0e68c9a1c213aac00e4b39b
-[8]: http://drupal.org
-[9]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
+[1]: https://github.com/kexecboot/kexecboot/commit/4a5d01e1c482722c4273edf8d01c13ecdb26884d
+[2]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
+[3]: https://github.com/kexecboot/kexecboot/commit/4f9e066b69a85e671d3f5455706766f90e02d4a0
+[4]: https://github.com/kexecboot/kexecboot/commit/f3d1606546f8816ed0e68c9a1c213aac00e4b39b
+[5]: http://drupal.org
+[6]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
   
