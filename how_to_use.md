@@ -18,4 +18,4 @@ Kexecboot understand following keys:
 
 GTA02 users may move selection only down by touchscreen tapping and choose selected item by pressing POWER or PHONE keys.
 
-[1]: /web/20120617181722/http://kexecboot.org/screenshots
+[1]: https://github.com/kexecboot/kexecboot/wiki/Screenshots
