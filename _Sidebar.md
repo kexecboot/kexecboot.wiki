@@ -12,13 +12,13 @@
 * [Download][download]
 * [Contact][contact]
 
-[home]: https://github.com/kexecboot/kexecboot/wiki/home
+[home]: https://github.com/kexecboot/kexecboot/wiki/Home
 
-[about]: https://github.com/kexecboot/kexecboot/wiki/about
+[about]: https://github.com/kexecboot/kexecboot/wiki/About
 
-[screenshots]: https://github.com/kexecboot/kexecboot/wiki/screenshots
+[screenshots]: https://github.com/kexecboot/kexecboot/wiki/Screenshots
 
-[documentation]: https://github.com/kexecboot/kexecboot/wiki/documentation
+[documentation]: https://github.com/kexecboot/kexecboot/wiki/Documentation
 [how_kexecboot_works]: https://github.com/kexecboot/kexecboot/wiki/how_kexecboot_works
 [how_to_brand]: https://github.com/kexecboot/kexecboot/wiki/how_to_brand
 [how_to_use]: https://github.com/kexecboot/kexecboot/wiki/how_to_use
