@@ -2,6 +2,7 @@
 Submitted by Jay7 on Wed, 04/20/2011 - 12:08
 
 Kexecboot configure options are:  
+\--enable-static-linking | compile kexecboot as static executable [default=no]  
 \--enable-fbui | compile with framebuffer user interface [default=yes]  
 \--enable-fbui-width | limit FB UI width to specified value [default=no]  
 \--enable-fbui-height | limit FB UI height to specified value [default=no]  
@@ -17,7 +18,12 @@ Kexecboot configure options are:
 \--enable-host-debug | allow for non-destructive executing of kexecboot on host system [default=no]  
 \--enable-bg-buffer | enable special buffer to hold pre-drawed FB GUI background (speedup UI redraw) [default=no]  
 \--enable-numkeys | allow to choose menu item by 0-9 keys [default=yes]  
+\--enable-devtmpfs | mount devtmpfs at startup in init-mode [default=yes]
 \--enable-timeout[=sec] | allow to boot 1st kernel after timeout in seconds [default=no]  
 \--enable-delay[=sec] | specify delay before devices scanning for slow devices to arrive (CF cards mostly) [default=1]  
 \--enable-bpp[=list] | enable support of specified bpp modes only (all,32,24,18,16,4,2,1) [default=all]  
-\--enable-evdev-rate[=first_delay,repeat_delay] | change evdev (keyboard/mouse) repeat rate (in milliseconds) [default=no] \(will use 1000,250 if 'yes' specified\)
+\--enable-fb-transfer-width[=bits] | choose RAM to framebuffer transfer width (32/16/8) [default=32]  
+\--enable-evdev-rate[=first_delay,repeat_delay] | change evdev (keyboard/mouse) repeat rate (in milliseconds) [default=no] \(will use 1000,250 if 'yes' specified\)  
+\--with-kexec-binary | look for kexec binary at path [default="/usr/sbin/kexec"]  
+\--with-ubiattach-binary | look for kexec binary at path [default="/usr/sbin/ubiattach"]  
+\--enable-ubi-vid-hdr-offset[=bytes] | UBI VID header offset [default=no]  
