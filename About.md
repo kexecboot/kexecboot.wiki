@@ -1,4 +1,3 @@
-# About
 Kexecboot is a C program able to scan the partitions on available devices, offering a graphical framebuffer menu and allowing user to select from which one to boot. Specifically, kexecboot creates the command line for kexec.
 
 
@@ -10,7 +9,7 @@ Initially the program has been developed for Sharp Zaurus PDA (armv5te). For the
 Kexecboot is free software. You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either [version 2][1], or (at your option) any [later version][2].
 
 
-## Features
+### Features
 Flashed on NAND and launched as first kernel by the original bootloader, this solution gives following advantages:
 * multi machine support: we build for many architectures using OpenEmbedded (tested on arm, mipsel and x86/x86_64)
 * zImage and uImage (for arm and sh) support
