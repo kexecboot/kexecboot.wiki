@@ -3,7 +3,7 @@ Submitted by Jay7 on Wed, 04/20/2011 - 11:53
 
 Kexecboot is looking into targets media /boot directory for boot.cfg file (/boot/boot.cfg). If found it will be loaded and parsed.
 
-File boot.cfg is plain text file. Lines starting from '#' are comments. Options have form of 'KEY=value'.
+File boot.cfg is plain text file. Lines starting from '#' are comments. Options have form of `KEY=value`.
 A config file may have multiple sections separated by `LABEL` parameter.
 
 
