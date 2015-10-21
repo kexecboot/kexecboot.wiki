@@ -90,9 +90,6 @@ Submitted by Jay7 on Wed, 12/08/2010 - 00:37
 Kexecboot project got nice website today.
 
 
-[1]: https://github.com/kexecboot/kexecboot/wiki/About
-[2]: http://www.gnu.org/licenses/gpl-2.0.html
-[3]: http://www.gnu.org/licenses/gpl.html
 [4]: https://github.com/kexecboot/kexecboot/commit/4a5d01e1c482722c4273edf8d01c13ecdb26884d
 [5]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
 [6]: https://github.com/kexecboot/kexecboot/commit/4f9e066b69a85e671d3f5455706766f90e02d4a0
