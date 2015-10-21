@@ -9,7 +9,7 @@
     * [How to write config file][how_to_write_config]
     * [Kexecboot configure options][configure_options]
     * [How to compile kexecboot][how_to_compile]
-    * [How to compile kexecboot with OE/Yocto][oe-yocto]
+    * [How to cross-compile kexecboot with OE/Yocto][oe-yocto]
 * [Download][download]
 * [Contact][contact]
 
