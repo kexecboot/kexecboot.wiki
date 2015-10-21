@@ -59,6 +59,21 @@ Kexecboot got simple text-mode user interface. So now you can use kexecboot with
 Other frequently asked feature that was implemented is ability to have multiple kernels per partition on device.
 Now boot.cfg may have multiple sections that are delimited by KERNEL parameter. Read [how to write config file][5] for details. 
 
+## Happy new year!
+Submitted by Jay7 on Fri, 12/31/2010 - 03:56
+We have done small 'pre-new-year' code cleanup. Note, that all --with-* configure options now are converted to --enable-* syntax.
+
+Also we are glad to say about kexecboot version bump to 0.5.8 in preparation to 0.6 release! Check our site for news in new year!
+
+## New feature
+Submitted by Jay7 on Wed, 12/29/2010 - 13:30
+Now kexecboot can do automatic boot of first kernel in list after timeout. Feature is experimental and may be configured only at compile-time (--enable-timeout configure option). If you are using this feature please let us know.
+Thanks to Attila Sukosd for initial implementation of this feature.
+
+## Project website started
+Submitted by Jay7 on Wed, 12/08/2010 - 00:37
+Kexecboot project got nice website today.
+
 
 [1]: https://github.com/kexecboot/kexecboot/commit/4a5d01e1c482722c4273edf8d01c13ecdb26884d
 [2]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
