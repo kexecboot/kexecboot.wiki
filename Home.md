@@ -84,7 +84,7 @@ Also we are glad to say about kexecboot version bump to 0.5.8 in preparation to 
 ## New feature
 Submitted by Jay7 on Wed, 12/29/2010 - 13:30
 
-Now kexecboot can do automatic boot of first kernel in list after timeout. Feature is experimental and may be configured only at compile-time (--enable-timeout configure option). If you are using this feature please let us know.
+Now kexecboot can do automatic boot of first kernel in list after timeout. Feature is experimental and may be configured only at compile-time (`--enable-timeout` configure option). If you are using this feature please let us know.
 
 Thanks to Attila Sukosd for initial implementation of this feature.
 
