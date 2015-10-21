@@ -9,6 +9,7 @@
     * [How to write config file][how_to_write_config]
     * [Kexecboot configure options][configure_options]
     * [How to compile kexecboot][how_to_compile]
+    * [How to compile kexecboot with OE/Yocto][oe-yocto]
 * [Download][download]
 * [Contact][contact]
 
@@ -25,6 +26,7 @@
 [how_to_write_config]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
 [configure_options]: https://github.com/kexecboot/kexecboot/wiki/configure_options
 [how_to_compile]: https://github.com/kexecboot/kexecboot/wiki/how_to_compile
+[oe-yocto]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
 
 [download]: https://github.com/kexecboot/kexecboot/wiki/Download
 [contact]: https://github.com/kexecboot/kexecboot/wiki/Contact
