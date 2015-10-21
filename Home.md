@@ -8,4 +8,4 @@ Please read the latest [news][4]
 [1]: https://github.com/kexecboot/kexecboot/wiki/About
 [2]: http://www.gnu.org/licenses/gpl-2.0.html
 [3]: http://www.gnu.org/licenses/gpl.html
-4[]: https://github.com/kexecboot/kexecboot/wiki/News
+[4]: https://github.com/kexecboot/kexecboot/wiki/News
