@@ -1,6 +1,7 @@
 # My menu
 * [Home][home]
 * [About][about]
+* [News][news]
 * [Screenshots][screenshots]
 * [Documentation][documentation]
     * [How kexecboot works][how_kexecboot_works]
@@ -14,7 +15,7 @@
 * [Contact][contact]
 
 [home]: https://github.com/kexecboot/kexecboot/wiki/Home
-
+[news]: https://github.com/kexecboot/kexecboot/wiki/News
 [about]: https://github.com/kexecboot/kexecboot/wiki/About
 
 [screenshots]: https://github.com/kexecboot/kexecboot/wiki/Screenshots
