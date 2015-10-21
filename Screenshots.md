@@ -1,4 +1,3 @@
-#  Screenshots
 ### Kexecboot dev ![2 ubifs][17]
 ### Kexecboot v0.5.9
 ![poodle - full][18]![poodle - detail][19]![poodle - system menu][20]![poodle - debug][21]
