@@ -57,7 +57,7 @@ Video: <http://www.youtube.com/watch?v=pteHg54WBbQ>
 ## Select menu items by 0-9 keys
 Submitted by Jay7 on Thu, 05/05/2011 - 23:19
 
-Ability to choose one of first 10 menu items by 0-9 keys was pushed into git master today. Behaviour is controlled by `\--enable-numkeys` configure option. Note that this option is enabled by default. Now you may select menu items even without any user interface (in headless mode e.g.). Menu items are enumerated from 0 (first/top item) to 9. So to enter 'System menu' just press 0 in main menu. Then press 0 again to go back to main menu.
+Ability to choose one of first 10 menu items by `0`-`9` keys was pushed into git master today. Behaviour is controlled by `--enable-numkeys` configure option. Note that this option is enabled by default. Now you may select menu items even without any user interface (in headless mode e.g.). Menu items are enumerated from 0 (first/top item) to 9. So to enter 'System menu' just press `0` in main menu. Then press `0` again to go back to main menu.
 
 ## Limit FB UI size by configure options
 Submitted by Jay7 on Thu, 04/28/2011 - 00:56
