@@ -51,7 +51,7 @@ Submitted by Jay7 on Thu, 04/28/2011 - 00:56 To change FB UI size limits you was
 
 ## Site migrated to drupal
 Submitted by Jay7 on Wed, 04/20/2011 - 12:55
-We have changed our sites CMS engine today. So our site is [powered by Drupal][http://drupal.org] now.
+We have changed our sites CMS engine today. So our site is [powered by Drupal][5] now.
 
 ## Text-mode UI and multiple kernels per partition
 Submitted by Jay7 on Wed, 03/02/2011 - 03:26
@@ -64,5 +64,6 @@ Now boot.cfg may have multiple sections that are delimited by KERNEL parameter. 
 [2]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
 [3]: https://github.com/kexecboot/kexecboot/commit/4f9e066b69a85e671d3f5455706766f90e02d4a0
 [4]: https://github.com/kexecboot/kexecboot/commit/f3d1606546f8816ed0e68c9a1c213aac00e4b39b
-[5]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
+[5]: http://drupal.org
+[6]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
   
