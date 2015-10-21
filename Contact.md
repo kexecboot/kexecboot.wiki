@@ -1,10 +1,9 @@
-# Contact
 Current kexecboot team:
 * Yury 'Jay7' Bushmelev 
 * Andrea 'ant' Adami
 
 
-## Hall of fame
+### Hall of fame
 **Thomas 'thesing' Kunze. Initial kexecboot author and developer up to version 0.3** 
 * [Omegamoon][1]. Thanks for initial configuration files support, text UI (still not mainlined yet) and other small and big improvements/comments/ideas. 
 * Koen Kooi. Thanks for support in [Ångström embedded linux distribution][2] and for some comments/ideas. 
@@ -16,7 +15,7 @@ Current kexecboot team:
 * Edwin Kouwenberg. Thanks for fixing our framebuffer code.
 
 
-## IRC
+### IRC
 You can meet us on freenode, channel \#kexecboot. [Join now via FreeNode web IRC-client][3].
 
 
