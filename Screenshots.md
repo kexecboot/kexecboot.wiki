@@ -10,6 +10,7 @@
 ### Kexecboot v0.3
 ![kexecboot v0.3 on Sharp Zaurus collie][25]
 
+
 [17]: https://cloud.githubusercontent.com/assets/943151/10638581/02e0797e-780c-11e5-8c4c-f60aba20cd39.jpg
 [18]: https://cloud.githubusercontent.com/assets/943151/10638563/e60de8ae-780b-11e5-82d8-74a9762e8b12.jpg
 [19]: https://cloud.githubusercontent.com/assets/943151/10638567/ea839352-780b-11e5-9ba3-75f2bf5cb7a3.jpg
