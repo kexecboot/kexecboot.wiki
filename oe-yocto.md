@@ -1,4 +1,6 @@
-[Source](http://web.archive.org/web/20130611231207/http://kexecboot.org/documentation/crosscompiling/oe-yocto "Permalink to linux-yocto-tiny as base for the creation of a kernel with embedded initramfs-kexecboot") # linux-yocto-tiny as base for the creation of a kernel with embedded initramfs-kexecboot In [OpenEmbedded][1] we used linux-yocto-tiny from the [ oe-core layer][2] as base for the creation of a kernel with embedded initramfs in the [ meta-initramfs layer.][3] The recipes hosted there are paired by the .bbappends in the [ meta-handheld BSP layer][4] (see [ kexecboot-klibc_git.bb][5] and [ kexecboot-klibc_git.bbappend][6]). PREMISES In kernel.bbclass there is logic allowing to embed an image as initramfs during the build of a kernel. CASE OF STUDY We want to deploy an upgrade kit composed by a binary installer/flasher and a zImage kernel+initramfs for .
+# linux-yocto-tiny as base for the creation of a kernel with embedded initramfs-kexecboot
+
+In [OpenEmbedded][1] we used linux-yocto-tiny from the [ oe-core layer][2] as base for the creation of a kernel with embedded initramfs in the [ meta-initramfs layer.][3] The recipes hosted there are paired by the .bbappends in the [ meta-handheld BSP layer][4] (see [ kexecboot-klibc_git.bb][5] and [ kexecboot-klibc_git.bbappend][6]). PREMISES In kernel.bbclass there is logic allowing to embed an image as initramfs during the build of a kernel. CASE OF STUDY We want to deploy an upgrade kit composed by a binary installer/flasher and a zImage kernel+initramfs for .
 
 NEEDED FILES  
 In the minimalistic case we need just to add our BSP layer providing the configuration files for .
@@ -37,16 +39,16 @@ SEE FOR EXAMPLE THE CORRESPONDING FILES:
 4)[ zaurus-updater][11]  
 5) [ zaurus-installer][12]
 
-[1]: /web/20130611231207/http://www.openembedded.org/wiki/OpenEmbedded-Core
-[2]: /web/20130611231207/http://cgit.openembedded.org/openembedded-core
-[3]: /web/20130611231207/http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs
-[4]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld
-[5]: /web/20130611231207/http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-bsp/kexecboot/kexecboot-klibc_git.bb
-[6]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/kexecboot/kexecboot-klibc_git.bbappend
-[7]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld/tree/conf/machine/include/zaurus.inc
-[8]: /web/20130611231207/http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-bsp/images/initramfs-kexecboot-klibc-image.bb
-[9]: /web/20130611231207/http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-kernel/linux/linux-yocto-tiny-kexecboot_3.8.bb
-[10]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld/tree/recipes-kernel/linux/linux-yocto-tiny-kexecboot_3.8.bbappend
-[11]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/zaurus-utils/zaurus-updater.bb
-[12]: /web/20130611231207/http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/zaurus-utils/zaurus-installer.bb
+[1]: http://www.openembedded.org/wiki/OpenEmbedded-Core
+[2]: http://cgit.openembedded.org/openembedded-core
+[3]: http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs
+[4]: http://cgit.openembedded.org/meta-handheld
+[5]: http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-bsp/kexecboot/kexecboot-klibc_git.bb
+[6]: http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/kexecboot/kexecboot-klibc_git.bbappend
+[7]: http://cgit.openembedded.org/meta-handheld/tree/conf/machine/include/zaurus.inc
+[8]: http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-bsp/images/initramfs-kexecboot-klibc-image.bb
+[9]: http://cgit.openembedded.org/meta-openembedded/tree/meta-initramfs/recipes-kernel/linux/linux-yocto-tiny-kexecboot_3.8.bb
+[10]: http://cgit.openembedded.org/meta-handheld/tree/recipes-kernel/linux/linux-yocto-tiny-kexecboot_3.8.bbappend
+[11]: http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/zaurus-utils/zaurus-updater.bb
+[12]: http://cgit.openembedded.org/meta-handheld/tree/recipes-bsp/zaurus-utils/zaurus-installer.bb
   
