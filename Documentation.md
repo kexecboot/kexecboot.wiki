@@ -1,5 +1,3 @@
-# Documentation
-
 * [Index]
     * [How kexecboot works][how_kexecboot_works]
     * [How to brand kexecboot for my distro][how_to_brand]
