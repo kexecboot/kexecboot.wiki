@@ -20,16 +20,6 @@ Current kexecboot team:
 You can meet us on freenode, channel \#kexecboot. [Join now via FreeNode web IRC-client][3].
 
 
-## Project page on LinuxToGo
-You can contact us via [tracker][4].
-
-
-## Mailing list
-We have [mailing list][5]. It's not widely used but we have it :)
-
-
 [1]: http://www.omegamoon.com/blog/
 [2]: http://www.angstrom-distribution.org/
 [3]: http://webchat.freenode.net/?channels=%23kexecboot
-[4]: http://projects.linuxtogo.org/tracker/?group_id=50
-[5]: http://lists.linuxtogo.org/mailman/listinfo/kexecboot-devel
