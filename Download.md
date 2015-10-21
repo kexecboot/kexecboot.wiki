@@ -1,12 +1,11 @@
-#  Download
-## GIT tree
+### GIT tree
 Command to fetch:  
 git clone git://github.com/kexecboot/kexecboot.git
 
 Browse GIT online here:  
 <http://github.com/kexecboot/kexecboot>
 
-## Pre-compiled images File:
+### Pre-compiled images File:
 [kexecboot-kernel 3.2 for Zaurus akita][1]  
 [kexecboot-kernel 3.2 for Zaurus c7x0][2]  
 [kexecboot-kernel 3.2 for Zaurus collie][3]  
