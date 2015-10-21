@@ -28,8 +28,8 @@ You can contact us via [tracker][4].
 We have [mailing list][5]. It's not widely used but we have it :)
 
 
-[1]: /web/20120617144827/http://www.omegamoon.com/blog/
-[2]: /web/20120617144827/http://www.angstrom-distribution.org/
-[3]: /web/20120617144827/http://webchat.freenode.net/?channels=%23kexecboot
-[4]: /web/20120617144827/http://projects.linuxtogo.org/tracker/?group_id=50
-[5]: /web/20120617144827/http://lists.linuxtogo.org/mailman/listinfo/kexecboot-devel
+[1]: http://www.omegamoon.com/blog/
+[2]: http://www.angstrom-distribution.org/
+[3]: http://webchat.freenode.net/?channels=%23kexecboot
+[4]: http://projects.linuxtogo.org/tracker/?group_id=50
+[5]: http://lists.linuxtogo.org/mailman/listinfo/kexecboot-devel
