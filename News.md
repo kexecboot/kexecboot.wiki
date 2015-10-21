@@ -94,6 +94,6 @@ Kexecboot project got nice website today.
 [2]: https://github.com/kexecboot/kexecboot/wiki/oe-yocto
 [3]: https://github.com/kexecboot/kexecboot/commit/4f9e066b69a85e671d3f5455706766f90e02d4a0
 [4]: https://github.com/kexecboot/kexecboot/commit/f3d1606546f8816ed0e68c9a1c213aac00e4b39b
-[5]: http://drupal.org
+[5]: http://www.drupal.org
 [6]: https://github.com/kexecboot/kexecboot/wiki/how_to_write_config
   
