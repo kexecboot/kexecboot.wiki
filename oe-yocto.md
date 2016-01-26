@@ -1,7 +1,11 @@
 # linux-yocto-tiny as base for the creation of a kernel with embedded initramfs-kexecboot
 Submitted by ant on Mon, 09/17/2012 - 21:52
 
-In [OpenEmbedded][1] we used linux-yocto-tiny from the [ oe-core layer][2] as base for the creation of a kernel with embedded initramfs in the [ meta-initramfs layer.][3] The recipes hosted there are paired by the .bbappends in the [ meta-handheld BSP layer][4] (see [ kexecboot-klibc_git.bb][5] and [ kexecboot-klibc_git.bbappend][6]). PREMISES In kernel.bbclass there is logic allowing to embed an image as initramfs during the build of a kernel. CASE OF STUDY We want to deploy an upgrade kit composed by a binary installer/flasher and a zImage kernel+initramfs for .
+In [OpenEmbedded][1] we used linux-yocto-tiny from the [ oe-core layer][2] as base for the creation of a kernel with embedded initramfs in the [ meta-initramfs layer.][3] The recipes hosted there are paired by the .bbappends in the [ meta-handheld BSP layer][4] (see [ kexecboot-klibc_git.bb][5] and [ kexecboot-klibc_git.bbappend][6]).
+
+PREMISES In kernel.bbclass there is logic allowing to embed an image as initramfs during the build of a kernel.
+
+CASE OF STUDY We want to deploy an upgrade kit composed by a binary installer/flasher and a zImage kernel+initramfs for .
 
 NEEDED FILES  
 In the minimalistic case we need just to add our BSP layer providing the configuration files for .
