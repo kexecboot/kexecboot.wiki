@@ -21,8 +21,8 @@ IMAGE_FSTYPES = "${INITRAMFS_FSTYPES}"
 IMAGE_INSTALL = "my-list-of-packages"  
 
 3) linux-my-initramfs.bb - the recipe for the kernel will contain the line:  
-INITRAMFS_IMAGE = "my-initramfs-image"
-INITRAMFS_TASK = "${INITRAMFS_IMAGE}:do_image_complete"
+INITRAMFS_IMAGE = "my-initramfs-image"  
+INITRAMFS_TASK = "${INITRAMFS_IMAGE}:do_image_complete"  
 
 We just want to deploy the kernel and don't need a package, so we set:  
 PACKAGES = ""
