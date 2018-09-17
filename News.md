@@ -1,4 +1,11 @@
-### Kexecboot GitHub Wiki
+### kexecboot v 0.7 coming
+Submitted by ant on Mon, 09/17/2018 - 11:34
+
+With the help of Tony we did finally implement the devicetree options and much more.
+We are now trying to improve the detection of the block devices without adding a fix delay, battling with the deferred probing mechanism introduced in kernel.
+The next relese of kexecboot will support the recent kexec binaries: please read carefully kexec documentation (e.g. --atags is now needed for older arm devices not supporting devicetree).
+
+### kexecboot GitHub Wiki
 Submitted by ant on Wed, 10/21/2015 - 15:17
 
 The website kexecboot.org is now inactive.
