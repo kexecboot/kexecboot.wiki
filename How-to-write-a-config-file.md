@@ -1,5 +1,3 @@
-# How to write config file
-
 Kexecboot is looking into the targets media `/boot` directory for a `boot.cfg` file (`/boot/boot.cfg`). If found it will be loaded and parsed.
 
 `boot.cfg` is a plain text file. Line starting from '#' is a comment. Option have a form of `KEY=value`.
