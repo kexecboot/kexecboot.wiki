@@ -1,8 +1,8 @@
 # How to write config file
 
-Kexecboot is looking into the targets media /boot directory for a boot.cfg file (/boot/boot.cfg). If found it will be loaded and parsed.
+Kexecboot is looking into the targets media `/boot` directory for a `boot.cfg` file (`/boot/boot.cfg`). If found it will be loaded and parsed.
 
-`boot.cfg` is a plain text file. Lines starting from '#' are comments. Options have a form of `KEY=value`.
+`boot.cfg` is a plain text file. Line starting from '#' is a comment. Option have a form of `KEY=value`.
 A config file may have multiple sections separated by `LABEL` parameter.
 
 The possible options are:
